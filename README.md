@@ -71,3 +71,7 @@ flowchart TD
 In **2022**, Lau Wan Jing developed OnlineTutor as a BSc (Hons) Computer Science project to give students a place to study together between classes. The report covers requirements, interface and database design, implementation, and functional testing. Its proposed enhancements include more courses, richer quiz formats, and file attachments in discussion threads.
 
 Public report link: [Read the final report (PDF)](https://drive.google.com/file/d/1yYnITzUYNF61sHkst4pDgORpLRoML2dj/view?usp=sharing)
+
+---
+
+Showcase text and flowcharts © 2026 Lau Wan Jing. All rights reserved.
